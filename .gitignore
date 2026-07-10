@@ -1,0 +1,39 @@
+# Python - Archivos compilados y caché
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+htmlcov/
+.tox/
+.coverage
+.cache
+nosetests.xml
+coverage.xml
+*.mo
+*.pot
+
+# Entornos Virtuales (¡Crucial no subir la carpeta venv!)
+venv/
+.venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Configuraciones de PyCharm / IDEs
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# Archivos de Datos de Prueba Masivos (Evita subir gigas a GitHub)
+*.log
+huge_fintech_audit.log
+
+# Sistema Operativo
+.DS_Store
+Thumbs.db
